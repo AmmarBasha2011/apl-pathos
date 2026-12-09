@@ -1,20 +1,20 @@
 {
-  "name": "pathos",
-  "package": "pathos",
-  "version": "1.0.0",
-  "title": "مكتبة pathos — مكتبة pathos للغة APL للغة APL",
-  "description": "مكتبة pathos للغة APL. كلمات عربية للغة APL تلف حزمة pathos.",
-  "entry": "pathos_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pathos"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pathos"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pathos"
+ "name": "pathos",
+ "package": "pathos",
+ "version": "1.0.0",
+ "title": "مكتبة pathos للغة APL",
+ "description": "مكتبة pathos للغة APL. كلمات عربية للغة APL تلف حزمة pathos.",
+ "entry": "pathos_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pathos"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pathos"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pathos"
 }
